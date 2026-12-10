@@ -76,4 +76,3 @@ The order matters: the clamp screw is reached through the barrel, so fit the cab
 | `slice/slice.sh` | slices the parts with OrcaSlicer from the command line |
 | `fea/` | a small stress simulation of the clamp (gmsh + scikit-fem), used to compare v6 and v7 |
 | `texture/` | an experiment with a grip texture on the desk faces (BumpMesh) |
-| `docs/benches/` | the design rules each discipline follows in this project |
