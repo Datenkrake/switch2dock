@@ -12,11 +12,11 @@ Current version: **v8b**.
 
 ## Parts
 
-| Part | STL | What it does |
-|---|---|---|
-| Top part | [`stl/top-part-v8b.stl`](stl/top-part-v8b.stl) | A 20 × 45 mm block standing on the desk top, with the tray for the plug, the barrel for the spring behind it, and the post down the desk's edge. |
-| Clamp jaw | [`stl/clamp-jaw-v8b.stl`](stl/clamp-jaw-v8b.stl) | Reaches 20 mm under the desk top. The clamp screw pulls it up against the top part's post. |
-| Cable stop | [`stl/cable-stop-v8b.stl`](stl/cable-stop-v8b.stl) | Pinches the cable inside the barrel. The spring pushes against it, which keeps the plug pulled back. |
+| Part | STL | STEP | What it does |
+|---|---|---|---|
+| Top part | [`stl/top-part-v8b.stl`](stl/top-part-v8b.stl) | [`step/top-part-v8b.step`](step/top-part-v8b.step) | A 20 × 45 mm block standing on the desk top, with the tray for the plug, the barrel for the spring behind it, and the post down the desk's edge. |
+| Clamp jaw | [`stl/clamp-jaw-v8b.stl`](stl/clamp-jaw-v8b.stl) | [`step/clamp-jaw-v8b.step`](step/clamp-jaw-v8b.step) | Reaches 20 mm under the desk top. The clamp screw pulls it up against the top part's post. |
+| Cable stop | [`stl/cable-stop-v8b.stl`](stl/cable-stop-v8b.stl) | [`step/cable-stop-v8b.step`](step/cable-stop-v8b.step) | Pinches the cable inside the barrel. The spring pushes against it, which keeps the plug pulled back. |
 
 The STLs already lie on their print faces. The dock as designed fits a desk top **28.75 mm** thick (parameter `t_desk` in the source).
 
@@ -70,9 +70,11 @@ The order matters: the clamp screw is reached through the barrel, so fit the cab
 | Path | What |
 |---|---|
 | `stl/` | the parts to print (current version) |
-| `designs/*.sc` | the parametric SolidCraft source, one file per version (v1 … v8b) |
-| `designs/*.step` | STEP copies for any other CAD program |
+| `step/` | the same parts as STEP, one file each, for any other CAD program |
+| `designs/usb-dock-v8b.sc` | the parametric SolidCraft source of the current version |
+| `designs/usb-dock-v8b.step` | the whole assembly as one STEP: the three parts with the screws and the insert in place |
 | `images/` | the picture above |
 | `slice/slice.sh` | slices the parts with OrcaSlicer from the command line |
 | `fea/` | a small stress simulation of the clamp (gmsh + scikit-fem), used to compare v6 and v7 |
-| `texture/` | an experiment with a grip texture on the desk faces (BumpMesh) |
+
+Earlier versions (v1 … v8) are in the git history.
