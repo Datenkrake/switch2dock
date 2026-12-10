@@ -15,7 +15,7 @@ from skfem import (MeshTet, ElementTetP2, ElementVector, Basis, FacetBasis,
 from skfem.helpers import dot, sym_grad, ddot, trace, eye
 from skfem.models.elasticity import linear_elasticity, lame_parameters
 
-D = "/home/seba/kDrive/Krake/bracket/designs/fea/"
+D = "/home/seba/kDrive/Krake/switch-dock/designs/fea/"
 E, NU = 2400.0, 0.35          # MPa: PHA, printed solid (colorFabb allPHA ~2.4-3 GPa)
 KN = 2.0e4                    # N/mm^3: desk as stiff springs (normal)
 KT = 2.0e3                    # N/mm^3: sticking friction (tangential)

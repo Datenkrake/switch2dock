@@ -5,7 +5,7 @@
 set -e
 V=${1:-v4}
 HERE=$(cd "$(dirname "$0")" && pwd)
-D=/home/seba/kDrive/Krake/bracket/designs
+D=/home/seba/kDrive/Krake/switch-dock/designs
 S=${ORCA_DATA_COPY:-/tmp/orca-data-bracket}
 rm -rf "$S" && mkdir -p "$S"
 cp -r ~/.config/OrcaSlicer/OrcaSlicer.conf ~/.config/OrcaSlicer/system ~/.config/OrcaSlicer/user ~/.config/OrcaSlicer/printers "$S"/

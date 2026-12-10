@@ -3,7 +3,7 @@ import numpy as np, matplotlib, sys
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
-D = "/home/seba/kDrive/Krake/bracket/designs/fea/"
+D = "/home/seba/kDrive/Krake/switch-dock/designs/fea/"
 def surf(case):
     d = np.load(D + f"{case}-result.npz"); p, t, vm = d["p"], d["t"], d["vm"]
     f = np.vstack([t[[0,1,2]].T, t[[0,1,3]].T, t[[0,2,3]].T, t[[1,2,3]].T])
@@ -24,4 +24,4 @@ for i, (el, az, lab) in enumerate(views):
 sm = plt.cm.ScalarMappable(cmap=cmap, norm=plt.Normalize(0, vmax))
 fig.colorbar(sm, ax=fig.axes, shrink=0.6, label="von Mises stress, MPa (300 N screw force)")
 fig.suptitle("v7 under 300 N clamp force: where the plastic works", fontsize=11)
-plt.savefig("/home/seba/kDrive/Krake/bracket/images/fea-v7-stress.png", facecolor="white")
+plt.savefig("/home/seba/kDrive/Krake/switch-dock/images/fea-v7-stress.png", facecolor="white")
